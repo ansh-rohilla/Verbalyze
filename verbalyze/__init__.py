@@ -73,6 +73,10 @@ from verbalyze.telephony import (
     DeclipperProfile,
     DeclipTelemetry,
     DeclipReport,
+    CellularHandoverConcealer,
+    HandoverState,
+    HandoverTelemetry,
+    HandoverReport,
 )
 
 __all__ = [
@@ -142,4 +146,8 @@ __all__ = [
     "DeclipperProfile",
     "DeclipTelemetry",
     "DeclipReport",
+    "CellularHandoverConcealer",
+    "HandoverState",
+    "HandoverTelemetry",
+    "HandoverReport",
 ]

@@ -254,6 +254,12 @@ from verbalyze.telephony.declipper import (
     DeclipTelemetry,
     DeclipReport,
 )
+from verbalyze.telephony.handover_concealer import (
+    CellularHandoverConcealer,
+    HandoverState,
+    HandoverTelemetry,
+    HandoverReport,
+)
 
 __all__ = [
     "DispatchResult",
@@ -445,6 +451,10 @@ __all__ = [
     "DeclipperProfile",
     "DeclipTelemetry",
     "DeclipReport",
+    "CellularHandoverConcealer",
+    "HandoverState",
+    "HandoverTelemetry",
+    "HandoverReport",
 ]
 
 

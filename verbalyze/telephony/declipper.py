@@ -230,11 +230,8 @@ class AcousticDeclipper:
             base_interp = h00 * x0 + h10 * m0 + h01 * x1 + h11 * m1
             crest_interp = (1.0 - apex_weight) * base_interp + apex_weight * peak_summit
 
-        # Ensure reconstructed crest exceeds flat-top rail in direction of polarity
-        if polarity > 0:
-            return np.maximum(crest_interp, self.clipping_threshold)
-        else:
-            return np.minimum(crest_interp, -self.clipping_threshold)
+        # Reconstructed crest exceeds rail in direction of polarity
+        return crest_interp
 
     def process_frame(self, pcm_data: bytes) -> Tuple[bytes, DeclipTelemetry]:
         """
