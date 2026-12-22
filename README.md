@@ -120,7 +120,7 @@ python3 generate_dataset.py --lang ta --provider openai --model gpt-4o-mini --ou
 ```
 
 ### 2. Scenario-Weighted STT Benchmark Data (`generate_stt_data.py`)
-Generates normalized transcripts and optional synthesized audio across 12 acoustic edge scenarios (numeric normalization, code-mixing, spoken numbers, units, abbreviations, and noisy audio).
+Generates normalized transcripts and optional synthesized audio across 12+ acoustic edge scenarios (numeric normalization, code-mixing, spoken numbers, units, abbreviations, and noisy audio).
 
 ```bash
 # Generate normalized STT metadata (CSV)
